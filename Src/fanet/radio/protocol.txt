@@ -524,6 +524,7 @@ Manufacturer IDs:
 ...
 0xFA		Various
 		0x0001-0x00FF		GetroniX
+		0x0100-0x01FF		fliteai	
 0xFB		Espressif based base stations, address is last 2bytes of MAC 
 0xFC		Unregistered Devices
 0xFD		Unregistered Devices
