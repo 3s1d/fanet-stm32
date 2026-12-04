@@ -5,7 +5,7 @@ Flying Ad-hoc Network
 Use SW4SRTM32
 
 # Protocol
-[Brief specification](https://github.com/3s1d/fanet-stm32/blob/master/Src/fanet/radio/protocol.txt)
+[Brief specification](https://github.com/3s1d/fanet-stm32/blob/master/Src/fanet/radio/protocol.md)
 
 # Documentation
 [Module (PDF)](https://github.com/3s1d/fanet-stm32/raw/master/fanet_module.pdf)
