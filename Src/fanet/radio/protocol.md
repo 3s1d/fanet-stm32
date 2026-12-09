@@ -490,6 +490,7 @@ We omitted a bit field that shows the protocol version as this would take to muc
 | 0x0F | FlyBrief |
 | 0x10 | alfapilot |
 | 0x11 | FANET+ (incl FLARM. Currently Skytraxx, Naviter, and Skybean) |
+| 0x12 | XContest |
 | ... | |
 | 0x20 | XC Tracer |
 | ... | |
